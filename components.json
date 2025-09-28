@@ -1,0 +1,43 @@
+{
+  "title": "Outlier",
+  "forms": [
+    {
+      "action": "",
+      "method": "POST",
+      "inputs": [
+        {
+          "type": "email",
+          "name": "email",
+          "placeholder": ""
+        },
+        {
+          "type": "password",
+          "name": "password",
+          "placeholder": ""
+        }
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "type": "email",
+      "name": "email",
+      "placeholder": ""
+    },
+    {
+      "type": "password",
+      "name": "password",
+      "placeholder": ""
+    }
+  ],
+  "buttons": [
+    {
+      "type": "button",
+      "text": "Login"
+    },
+    {
+      "type": "button",
+      "text": "Continue with Google"
+    }
+  ]
+}
